@@ -1,143 +1,19 @@
-
 <!doctype html>
 <html lang="uz">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101426">
-<meta name="description" content="DAVRA — do‘stlaring seni qanchalik taniydi?">
-<title>DAVRA — Do‘stlaring seni taniydimi?</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header class="top">
-  <a class="brand" href="./">◈ DAVRA</a>
-  <span class="creator">Sayriddin Y. tomonidan</span>
-  <button id="logout" class="ghost hidden">Chiqish</button>
-</header>
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101426"><meta name="description" content="DAVRA — do‘stlaring seni qanchalik taniydi?">
+<title>DAVRA — Do‘stlaring seni taniydimi?</title><link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top"><a class="brand" href="./">◈ DAVRA</a><span class="creator">Sayriddin Y. tomonidan</span><button id="logout" class="ghost hidden">Chiqish</button></header>
 <main>
-
-<section id="landing" class="hero">
-  <div class="eyebrow">DO‘STLIK SINOVI</div>
-  <h1>Do‘stlaring seni<br><em>qanchalik taniydi?</em></h1>
-  <p>10 ta savol tuz. Havolangni ulash. Haqiqiy do‘stlaringni sinab ko‘r.</p>
-
-  <div class="actions">
-    <button id="showSignup" class="primary">Boshlash</button>
-  </div>
-
-  <div class="preview">
-    <div class="podium">
-      <div class="place silver">🥈<b>2-o‘rin</b><small>8/10</small></div>
-      <div class="place gold">🥇<b>1-o‘rin</b><small>10/10</small></div>
-      <div class="place bronze">🥉<b>3-o‘rin</b><small>7/10</small></div>
-    </div>
-    <span>Eng yaqin do‘stlaring reytingda!</span>
-  </div>
-</section>
-
-<section id="welcome" class="panel hidden">
-  <div class="eyebrow">DAVRA 1.0</div>
-  <h2>DAVRA’ga xush kelibsiz!</h2>
-  <p class="muted">Davom etish uchun ismingizni kiriting.</p>
-
-  <form id="welcomeForm">
-    <label>Ismingiz
-      <input
-        id="welcomeName"
-        maxlength="32"
-        required
-        autocomplete="name"
-        placeholder="Masalan: Aziz">
-    </label>
-
-    <button class="primary full" type="submit">
-      Davom etish
-    </button>
-  </form>
-</section>
-
-<section id="dashboard" class="hidden">
-  <div class="dashhead">
-    <div>
-      <div class="eyebrow">SHAXSIY KABINET</div>
-      <h2>Salom, <span id="ownerName">do‘stim</span>!</h2>
-    </div>
-    <span class="pill">DAVRA 1.0</span>
-  </div>
-
-  <div class="panel">
-    <h3>Shaxsiy testing</h3>
-    <p class="muted">O‘zing haqingda 10 ta savol va to‘g‘ri javoblarni kiriting.</p>
-
-    <form id="quizForm">
-      <label>Isming yoki taxallusing
-        <input id="displayName" maxlength="32" required placeholder="Masalan: Aziz">
-      </label>
-
-      <div id="questions"></div>
-
-      <button class="primary full" type="submit">
-        Testni saqlash va havola yaratish
-      </button>
-    </form>
-  </div>
-
-  <div id="sharePanel" class="panel hidden">
-    <h3>Do‘stlaringga yubor</h3>
-    <p class="muted">Shaxsiy havolang tayyor:</p>
-
-    <div class="shareline">
-      <input id="shareUrl" readonly>
-      <button id="copyLink" class="secondary">Nusxalash</button>
-    </div>
-  </div>
-
-  <div class="panel">
-    <div class="row">
-      <h3>Do‘stlar reytingi</h3>
-      <button id="refresh" class="ghost">Yangilash ↻</button>
-    </div>
-
-    <div id="leaderboard" class="empty">
-      Hozircha natijalar yo‘q. Havolangni do‘stlaringga yubor!
-    </div>
-  </div>
-</section>
-
-<section id="friend" class="panel hidden">
-  <div class="eyebrow">DAVRA • DO‘STLIK SINOVI</div>
-  <h1 id="friendTitle">Do‘stingni qanchalik taniysan?</h1>
-  <p class="muted" id="friendIntro">Savollarga javob ber va reytingdan joy ol.</p>
-
-  <form id="friendForm">
-    <label>Isming
-      <input id="friendName" maxlength="32" required placeholder="Ismingni yoz">
-    </label>
-
-    <div id="friendQuestions"></div>
-
-    <button class="primary full" type="submit">
-      Javoblarni yuborish
-    </button>
-  </form>
-
-  <div id="friendResult" class="result hidden"></div>
-</section>
-
+<section id="landing" class="hero"><div class="eyebrow">DO‘STLIK SINOVI</div><h1>Do‘stlaring seni<br><em>qanchalik taniydi?</em></h1><p>10 ta savol tuz. Havolangni ulash. Haqiqiy do‘stlaringni sinab ko‘r.</p><div class="actions"><button id="showSignup" class="primary">Boshlash</button></div><div class="preview"><div class="podium"><div class="place silver">🥈<b>2-o‘rin</b><small>8/10</small></div><div class="place gold">🥇<b>1-o‘rin</b><small>10/10</small></div><div class="place bronze">🥉<b>3-o‘rin</b><small>7/10</small></div></div><span>Eng yaqin do‘stlaring reytingda!</span></div></section>
+<section id="welcome" class="panel hidden"><div class="eyebrow">DAVRA 1.0</div><h2>DAVRA’ga xush kelibsiz!</h2><p class="muted">Davom etish uchun ismingizni kiriting.</p><form id="welcomeForm"><label>Ismingiz<input id="welcomeName" maxlength="32" required autocomplete="name" placeholder="Masalan: Aziz"></label><button class="primary full" type="submit">Davom etish</button></form></section>
+<section id="dashboard" class="hidden"><div class="dashhead"><div><div class="eyebrow">SHAXSIY KABINET</div><h2>Salom, <span id="ownerName">do‘stim</span>!</h2></div><span class="pill">DAVRA 1.0</span></div>
+<div class="panel"><h3>Shaxsiy testing</h3><p class="muted">Tayyor shablon tanla. Savollarga 4 ta variant yoz va to‘g‘ri javobni belgilagin.</p><form id="quizForm"><label>Isming yoki taxallusing<input id="displayName" maxlength="32" required placeholder="Masalan: Aziz"></label><label>Savollar to‘plami<select id="templateSelect"><option>Do‘stlik</option><option>Xarakter</option><option>Qiziqishlar</option><option>Maktab</option><option>Orzular</option><option selected>Aralash</option></select></label><div id="questions"></div><button class="primary full" type="submit">Testni saqlash va havola yaratish</button></form></div>
+<div id="sharePanel" class="panel hidden"><h3>Do‘stlaringga yubor</h3><p class="muted">Shaxsiy havolang tayyor:</p><div class="shareline"><input id="shareUrl" readonly><button id="copyLink" class="secondary">Nusxalash</button></div></div>
+<div class="panel"><div class="row"><h3>Do‘stlar reytingi</h3><button id="refresh" class="ghost">Yangilash ↻</button></div><div id="leaderboard" class="empty">Hozircha natijalar yo‘q.</div></div></section>
+<section id="friend" class="panel hidden"><div class="eyebrow">DAVRA • DO‘STLIK SINOVI</div><h1 id="friendTitle">Do‘stingni qanchalik taniysan?</h1><p class="muted" id="friendIntro">Savollarga javob ber va reytingdan joy ol.</p><form id="friendForm"><label>Isming<input id="friendName" maxlength="32" required placeholder="Ismingni yoz"></label><button id="startFriend" class="primary full" type="button">Boshlash</button><div id="friendProgress" class="friend-progress hidden"><span id="friendProgressText">SAVOL 1/10</span><div class="progress-track"><div id="friendProgressFill"></div></div></div><div id="friendQuestions" class="hidden"></div><button id="sendFriend" class="primary full hidden" type="button">Natijani ko‘rish</button></form><div id="friendResult" class="result hidden"></div></section>
 <div id="notice" class="notice hidden" role="status"></div>
-
-</main>
-
-<footer>
-  © 2026 DAVRA · Yaratuvchi: <b>Sayriddin Y.</b>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="config.js"></script>
-<script src="app.js"></script>
-
-</body>
-</html>
+</main><footer>© 2026 DAVRA · Yaratuvchi: <b>Sayriddin Y.</b></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script></body></html>
